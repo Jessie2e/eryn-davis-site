@@ -120,7 +120,7 @@ export default function ErynDavisWebsite() {
     {
       id: "wedding",
       title: "Wedding Singer & MC",
-      image: "/eryndavis2.png",
+      image: "/ErynDavis2.png",
       tagline: "FULL-THROTTLE ROMANCE & MASSIVE DANCE FLOORS",
       desc: "Not your average boring wedding routine. I bring powerhouse vocals, charismatic crowd pacing, and a crisp emcee styling that keeps your timeline moving flawlessly. Classic Southern magic with a rock-and-roll heartbeat. Roll Tide style.",
       includes: ["Custom tailored ceremony arrangements", "Vibrant, live cocktail acoustic hour", "4 hours of high-energy reception performance", "Complete professional premium audio & light arrays"],
@@ -129,7 +129,7 @@ export default function ErynDavisWebsite() {
     {
       id: "cocktail",
       title: "Cocktail Hour & Lounges",
-      image: "/eryndavis1.png",
+      image: "/ErynDavis1.png",
       tagline: "SMOKY MOTOWN & REINVENTED ACOUSTIC CLASSICS",
       desc: "A rich, soulful atmosphere drenched in deep-cut soul, jazz standards, and modern pop hits flipped on their head. Designed specifically for high-end luxury cocktail spaces requiring an undeniable attitude.",
       includes: ["Curated jazz & classic R&B arrangements", "Sleek, low-profile performance setups", "Tailored background audio control between dynamic live sets"],
@@ -138,7 +138,7 @@ export default function ErynDavisWebsite() {
     {
       id: "festivals",
       title: "Festivals, Bars & Pride",
-      image: "/eryndavis3.png",
+      image: "/ErynDavis3.png",
       tagline: "FEARLESS ROCK ENERGY & UNAPOLOGETIC INCLUSIVITY",
       desc: "Wild, explosive arena-style rock dynamics mixed with warm Southern charm. Building entirely electric environments where everyone belongs. Raising the roof and screaming Roll Pride all night long.",
       includes: ["High-intensity crowd engagement & custom sets", "Full festival stage audio projection power", "Explicitly inclusive, high-vibe spaces"],
@@ -242,7 +242,7 @@ export default function ErynDavisWebsite() {
       <section className="relative min-h-screen flex items-center justify-start pt-24 pb-12 overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img 
-            src="/eryndavis3.png" 
+            src="/ErynDavis3.png" 
             alt="Eryn Davis Performing Live" 
             className="w-full h-full object-cover filter grayscale contrast-115 brightness-[0.85] transition-all duration-300"
             style={{ transform: "scale(1.15) translate(19%, -10%)" }} 
