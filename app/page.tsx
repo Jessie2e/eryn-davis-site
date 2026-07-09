@@ -329,7 +329,7 @@ export default function ErynDavisWebsite() {
             
             <div className="relative w-full aspect-[4/5] bg-[#171717] p-3 border border-white/10">
               <img 
-                src="/eryndavis2.png" 
+                src="/ErynDavis2.png" 
                 alt="Eryn Davis Headshot" 
                 className="w-full h-full object-cover filter contrast-115 grayscale saturate-50"
               />
